@@ -453,7 +453,9 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the [O'Saasy License](https://osaasy.dev) - see the [LICENSE](LICENSE) file for details.
+
+The O'Saasy License is similar to MIT but includes a restriction preventing use of the software to directly compete with the original author by offering it as a hosted SaaS product.
 
 ---
 
