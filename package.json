@@ -1,0 +1,25 @@
+{
+  "name": "chattasks",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "mobile": "yarn workspace @chattasks/mobile",
+    "api": "yarn workspace @chattasks/api",
+    "dev:api": "yarn workspace @chattasks/api dev",
+    "dev:mobile": "yarn workspace @chattasks/mobile start",
+    "build:api": "yarn workspace @chattasks/api build",
+    "db:migrate": "yarn workspace @chattasks/api prisma migrate dev",
+    "db:generate": "yarn workspace @chattasks/api prisma generate",
+    "db:studio": "yarn workspace @chattasks/api prisma studio"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
